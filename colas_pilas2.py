@@ -45,7 +45,7 @@ while ejecutar_de_nuevo.lower() == "s":
         else:
             print("Opción no válida. Intenta de nuevo.")
 
-    
+     
     ejecutar_de_nuevo = input("\n¿Deseas ejecutar el programa de nuevo? (s/n): ")
 
 print("\n¡Programa finalizado!")
